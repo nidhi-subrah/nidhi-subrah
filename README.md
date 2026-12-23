@@ -6,10 +6,10 @@
 </picture>
 
 <p>
-<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" alt="LinkedIn" height="36"/></picture></a>&nbsp;
-<a href="https://github.com/nidhi-subrah"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-github-dark.svg"><img src="assets/badge-github-light.svg" alt="GitHub" height="36"/></picture></a>&nbsp;
-<a href="mailto:n2subrah@uwaterloo.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" alt="Email" height="36"/></picture></a>&nbsp;
-<a href="https://github.com/nidhi-subrah/Portfolio2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-portfolio-dark.svg"><img src="assets/badge-portfolio-light.svg" alt="Portfolio" height="36"/></picture></a>
+<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" alt="LinkedIn" height="28"/></picture></a>&nbsp;
+<a href="https://github.com/nidhi-subrah"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-github-dark.svg"><img src="assets/badge-github-light.svg" alt="GitHub" height="28"/></picture></a>&nbsp;
+<a href="mailto:n2subrah@uwaterloo.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" alt="Email" height="28"/></picture></a>&nbsp;
+<a href="https://github.com/nidhi-subrah/Portfolio2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-portfolio-dark.svg"><img src="assets/badge-portfolio-light.svg" alt="Portfolio" height="28"/></picture></a>
 </p>
 
 </div>
