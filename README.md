@@ -1,36 +1,46 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="hi there, I'm Nidhi Subrahmanya. Computer Engineering @ University of Waterloo" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="hi there, I'm Nidhi Subrahmanya. Computer Engineering @ University of Waterloo" width="100%"/>
+</picture>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><img src="https://img.shields.io/badge/LinkedIn-1c1613?style=for-the-badge&logo=linkedin&logoColor=e8604f" alt="LinkedIn"/></a>
-<a href="https://github.com/nidhi-subrah"><img src="https://img.shields.io/badge/GitHub-1c1613?style=for-the-badge&logo=github&logoColor=e8604f" alt="GitHub"/></a>
-<a href="mailto:n2subrah@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-1c1613?style=for-the-badge&logo=gmail&logoColor=e8604f" alt="Email"/></a>
-<!-- TODO: point this at your deployed portfolio URL -->
-<a href="https://github.com/nidhi-subrah/Portfolio2026"><img src="https://img.shields.io/badge/Portfolio-e8604f?style=for-the-badge&logo=vercel&logoColor=140f0d" alt="Portfolio"/></a>
-
-<br/><br/>
-
-**Looking for Summer 2027 software engineering internships.** Let's chat!
+<p>
+<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1c1613?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2U4NjA0ZiI+PHBhdGggZD0iTTE5IDBoLTE0Yy0yLjc2MSAwLTUgMi4yMzktNSA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNXYtMTRjMC0yLjc2MS0yLjIzOC01LTUtNXptLTExIDE5aC0zdi0xMWgzdjExem0tMS41LTEyLjI2OGMtLjk2NiAwLTEuNzUtLjc5LTEuNzUtMS43NjRzLjc4NC0xLjc2NCAxLjc1LTEuNzY0IDEuNzUuNzkgMS43NSAxLjc2NC0uNzgzIDEuNzY0LTEuNzUgMS43NjR6bTEzLjUgMTIuMjY4aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwdjUuNjA0aC0zdi0xMWgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NnY2Ljc1OXoiLz48L3N2Zz4%3D"><img src="https://img.shields.io/badge/LinkedIn-efe6d6?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2QyNDkzYSI+PHBhdGggZD0iTTE5IDBoLTE0Yy0yLjc2MSAwLTUgMi4yMzktNSA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNXYtMTRjMC0yLjc2MS0yLjIzOC01LTUtNXptLTExIDE5aC0zdi0xMWgzdjExem0tMS41LTEyLjI2OGMtLjk2NiAwLTEuNzUtLjc5LTEuNzUtMS43NjRzLjc4NC0xLjc2NCAxLjc1LTEuNzY0IDEuNzUuNzkgMS43NSAxLjc2NC0uNzgzIDEuNzY0LTEuNzUgMS43NjR6bTEzLjUgMTIuMjY4aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwdjUuNjA0aC0zdi0xMWgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NnY2Ljc1OXoiLz48L3N2Zz4%3D" alt="LinkedIn"/></picture></a>
+<a href="https://github.com/nidhi-subrah"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-1c1613?style=for-the-badge&logo=github&logoColor=e8604f"><img src="https://img.shields.io/badge/GitHub-efe6d6?style=for-the-badge&logo=github&logoColor=d2493a" alt="GitHub"/></picture></a>
+<a href="mailto:n2subrah@uwaterloo.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1c1613?style=for-the-badge&logo=gmail&logoColor=e8604f"><img src="https://img.shields.io/badge/Email-efe6d6?style=for-the-badge&logo=gmail&logoColor=d2493a" alt="Email"/></picture></a>
+<a href="https://github.com/nidhi-subrah/Portfolio2026"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-e8604f?style=for-the-badge&logo=vercel&logoColor=140f0d"><img src="https://img.shields.io/badge/Portfolio-d2493a?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio"/></picture></a>
+</p>
 
 </div>
 
----
+<h3>About</h3>
 
-## About
+I'm a Computer Engineering student at the University of Waterloo who likes working across the stack, from React frontends and cloud APIs down to FPGAs and microcontrollers. I'm happiest building something people actually use, whether that's benefits enrollment at a health company, inspection tooling at a vision-systems company, or a translation app for Rohingya newcomers with a student AI team.
 
-I'm a Computer Engineering student at the University of Waterloo who likes working across the stack, from React frontends and cloud APIs down to FPGAs and microcontrollers. I'm happiest when I'm building something people actually use, and I've been lucky to do that at a health-benefits company, a vision-systems company, and a student AI team building for Rohingya newcomers.
+**Currently looking for Summer 2027 software engineering internships.** Let's chat!
 
-## What I work on
+<h3>What I work on</h3>
 
-**Full-stack products.** At CVRD Health I build benefits-enrollment features end to end across React, PHP/Laravel, Go and AWS, from a Figma-driven design system to multi-step enrollment flows with eligibility rules and saved progress. At Virtek Vision I built React/TypeScript tooling for camera and projector-based inspection systems, backed by REST APIs and a large Playwright test suite.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tracklist-dark.svg">
+  <img src="assets/tracklist-light.svg" alt="Tracklist: 01 Full-stack products, 02 Applied AI and data, 03 Embedded and hardware" width="100%"/>
+</picture>
 
-**Applied AI and data.** At WAT.ai I'm designing the APIs, AWS infrastructure and data models behind an English–Rohingya translation and pronunciation app. Before that I trained a PyTorch gesture classifier for Meta Quest hand tracking at Waterloo Reality Labs, and built workflow automation and an AI agent on Microsoft's data stack at Gay Lea.
+<details>
+<summary><b>Liner notes</b></summary>
 
-**Embedded and hardware.** I enjoy the point where software meets hardware: STM32 microcontrollers, FPGAs and Verilog, and low-level C. My latest project is an audio player that runs on a Nios II soft processor inside an FPGA.
+**01 · Full-stack products.** At CVRD Health I build benefits-enrollment features end to end across React, PHP/Laravel, Go and AWS, from a Figma-driven design system to multi-step enrollment flows with eligibility rules and saved progress. At Virtek Vision I built React/TypeScript tooling for camera and projector-based inspection systems, backed by REST APIs and a large Playwright test suite.
 
-## Tools I reach for
+**02 · Applied AI and data.** At WAT.ai I'm designing the APIs, AWS infrastructure and data models behind an English–Rohingya translation and pronunciation app. Before that I trained a PyTorch gesture classifier for Meta Quest hand tracking at Waterloo Reality Labs, and built workflow automation and an AI agent on Microsoft's data stack at Gay Lea.
+
+**03 · Embedded and hardware.** I enjoy the point where software meets hardware: STM32 microcontrollers, FPGAs and Verilog, and low-level C. My latest project is an audio player that runs on a Nios II soft processor inside an FPGA.
+
+</details>
+
+<h3 align="center">Gear</h3>
+
+<p align="center">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -46,6 +56,8 @@ I'm a Computer Engineering student at the University of Waterloo who likes worki
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![FPGA](https://img.shields.io/badge/FPGA_·_Verilog-8A2BE2?style=flat-square)
+
+</p>
 
 ---
 
