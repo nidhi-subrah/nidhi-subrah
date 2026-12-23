@@ -6,21 +6,23 @@
 </picture>
 
 <p>
-<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-1c1613?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2U4NjA0ZiI+PHBhdGggZD0iTTE5IDBoLTE0Yy0yLjc2MSAwLTUgMi4yMzktNSA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNXYtMTRjMC0yLjc2MS0yLjIzOC01LTUtNXptLTExIDE5aC0zdi0xMWgzdjExem0tMS41LTEyLjI2OGMtLjk2NiAwLTEuNzUtLjc5LTEuNzUtMS43NjRzLjc4NC0xLjc2NCAxLjc1LTEuNzY0IDEuNzUuNzkgMS43NSAxLjc2NC0uNzgzIDEuNzY0LTEuNzUgMS43NjR6bTEzLjUgMTIuMjY4aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwdjUuNjA0aC0zdi0xMWgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NnY2Ljc1OXoiLz48L3N2Zz4%3D"><img src="https://img.shields.io/badge/LinkedIn-f4f4f5?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2Q5M2Q0MiI+PHBhdGggZD0iTTE5IDBoLTE0Yy0yLjc2MSAwLTUgMi4yMzktNSA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNXYtMTRjMC0yLjc2MS0yLjIzOC01LTUtNXptLTExIDE5aC0zdi0xMWgzdjExem0tMS41LTEyLjI2OGMtLjk2NiAwLTEuNzUtLjc5LTEuNzUtMS43NjRzLjc4NC0xLjc2NCAxLjc1LTEuNzY0IDEuNzUuNzkgMS43NSAxLjc2NC0uNzgzIDEuNzY0LTEuNzUgMS43NjR6bTEzLjUgMTIuMjY4aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwdjUuNjA0aC0zdi0xMWgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NnY2Ljc1OXoiLz48L3N2Zz4%3D" alt="LinkedIn"/></picture></a>
-<a href="https://github.com/nidhi-subrah"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-1c1613?style=for-the-badge&logo=github&logoColor=e8604f"><img src="https://img.shields.io/badge/GitHub-f4f4f5?style=for-the-badge&logo=github&logoColor=d93d42" alt="GitHub"/></picture></a>
-<a href="mailto:n2subrah@uwaterloo.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1c1613?style=for-the-badge&logo=gmail&logoColor=e8604f"><img src="https://img.shields.io/badge/Email-f4f4f5?style=for-the-badge&logo=gmail&logoColor=d93d42" alt="Email"/></picture></a>
-<a href="https://github.com/nidhi-subrah/Portfolio2026"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-e8604f?style=for-the-badge&logo=vercel&logoColor=140f0d"><img src="https://img.shields.io/badge/Portfolio-d93d42?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio"/></picture></a>
+<a href="https://www.linkedin.com/in/nidhi-subrahmanya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" alt="LinkedIn" height="36"/></picture></a>&nbsp;
+<a href="https://github.com/nidhi-subrah"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-github-dark.svg"><img src="assets/badge-github-light.svg" alt="GitHub" height="36"/></picture></a>&nbsp;
+<a href="mailto:n2subrah@uwaterloo.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" alt="Email" height="36"/></picture></a>&nbsp;
+<a href="https://github.com/nidhi-subrah/Portfolio2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-portfolio-dark.svg"><img src="assets/badge-portfolio-light.svg" alt="Portfolio" height="36"/></picture></a>
 </p>
 
 </div>
 
 <h3>About</h3>
 
-I'm studying Computer Engineering at Waterloo, and right now I'm interning at CVRD Health, working on the enrollment flow people use to pick their benefits. A lot of that job is jumping between React, Laravel, Go and AWS to track down where a bug actually lives.
+I'm a Computer Engineering student at the University of Waterloo with an interest in building software that solves real-world problems.
 
-Outside of work I'm on the WAT.ai design team, building the backend for an app that helps Rohingya newcomers learn English. Before CVRD I was at Virtek Vision writing frontend and test code for laser inspection systems, and I like to keep one foot in hardware too. My latest project got an FPGA to play WAV files off an SD card.
+Most recently, I worked at CVRD Health, developing features for a benefits administration platform and tackling full-stack challenges using React, Laravel, Go and AWS. Previously, at Virtek Vision, I developed frontend features and automated tests for industrial laser inspection systems.
 
-I'm looking for a **Summer 2027 software engineering internship**. If you're hiring, or just want to talk shop, feel free to reach out.
+Outside of internships, I'm part of the WAT.ai design team, building the backend for an application that helps Rohingya newcomers learn English. I also enjoy exploring the intersection of software and hardware; one of my recent projects involved implementing an FPGA-based audio player that reads WAV files directly from an SD card.
+
+I'm always looking to learn, build and take on new technical challenges. **I'm currently seeking Summer 2027 Software Engineering internship opportunities and would love to connect!**
 
 <h3>What I work on</h3>
 
